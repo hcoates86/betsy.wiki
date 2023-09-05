@@ -105,17 +105,43 @@
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
-# Future Implementations
-## 3. Following
-* Logged in users can follow and unfollow other users.
-* Logged in users can view their followers and who they follow.
 
-## 4. Likes
-* Logged in users can like and unlike posts
+## 3. Shopping Cart
+### Add Product to Cart
+
+* As a logged in or logged out user, I want to be able to add an item to my cart.
+  * When I'm on the `/listing/:id` page:
+    * I should be able to click on the "add to cart" button.
+    * So that I can buy it.
+
+### Viewing Shopping Cart
+
+* As a logged in _or_ logged out user, I want to be able to view everything in my Shopping Cart.
+  * When I'm on the `/cart` page:
+    * I can view every item in my Shopping Cart.
+      * So that I can decide if I want it or not.
+
+### Updating Shopping Cart
+
+* As a logged in or logged out user, I want to be able to edit my Shopping Cart by clicking a quantity button associated with the cart item.
+  * When I'm on the `/cart` page:
+    * I can click "Edit" to make change the quantity of the item I'm purchasing.
+      * So that I can buy the right amount I need.
+
+### Deleting Shopping Cart Items
+
+* As a logged in or logged out user, I want to be able to delete my reviews by clicking a Remove button associated with the cart item.
+  * When I'm on the `/cart` page:
+    * I can click "Remove" to permanently remove an item from my cart.
+      * So that when I realize I shouldn't buy something, I can easily remove it.
+
+
+## 4. Search
+* Logged in or logged out users can search for listings
 
 # Bonus Features
-## 5. AWS Implementation
-* When submitting a post, logged in users can upload image files of approved file extensions.
+## 5. Categories
+* Categories to organize listings
 
-## 6. Search
-* Logged in users can search other user's profiles and view them.
+## 6. Favorites
+* Add listings to user favorites

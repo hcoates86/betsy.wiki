@@ -38,70 +38,70 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## 1. FauxTweets
+## 1. Product Listings
 
-### Create FauxTweets
+### Create Product Listings
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new Product Listings.
+  * When I'm on the `/new-listing` page:
+    * I can write and submit a new Product Listing.
+      * So that I can share my products for sale.
 
-### Viewing FauxTweets
+### Viewing Product Listings
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Product Listings.
+  * When I'm on the `/listings` page:
+    * I can view the ten most recently posted Product Listings.
+      * So that I can read and buy products.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in _or_ logged out user, I want to be able to view a specific Product Listings and its associated Reviews.
+  * When I'm on the `/listing/:id` page:
+    * I can view the content of the Product Listing, as well as the associated Reviews.
+      * So that I can read a listing and leave a review.
 
-### Updating FauxTweets
+### Updating Product Listings
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my Product Listings by clicking an Edit button associated with the Product Listings anywhere that Product Listings appears.
+  * When I'm on the `/listings`, `/listing/:id`, or `/users/:id/listings` pages:
+    * I can click "Edit" to make permanent changes to Product Listings I have posted.
+      * So that I can fix any errors I make in my Product Listings.
 
-### Deleting FauxTweets
+### Deleting Product Listings
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my Product Listings by clicking a Delete button associated with the Product Listing anywhere that Product Listing appears.
+  * When I'm on the `/listings`, `/listing/:id`, or `/users/:id/listings` pages:
+    * I can click "Delete" to permanently delete a Product Listings I have posted.
+      * So that when I realize I shouldn't have posted something for sale, I can easily remove it.
 
-## 2. Comments
+## 2. Reviews
 
-### Create Comments
+### Create Reviews
 
-* As a logged in user, I want to be able to post new comments.
-  * When I'm on the `/fauxtweets` page:
-    * I should be able to click on the "create comment" button.
-    * I can write and submit a new comment on a FauxTweet.
-    * So that I can share my comments with my friends about that FauxTweet.
+* As a logged in user, I want to be able to post new reviews.
+  * When I'm on the `/reviews` page:
+    * I should be able to click on the "create review" button.
+    * I can write and submit a new review on a Product Listing.
+    * So that I can share my comments with the world about that Product Listing.
 
-### Viewing Comments
+### Viewing Reviews
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted comments.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent reviews on a Product Listing.
+  * When I'm on the `/listings` page:
+    * I can view the ten most recently posted reviews.
+      * So that I can read and judge the product being reviewed.
 
-### Updating Comments
+### Updating Reviews
 
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-  * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to comments that I have posted.
-      * So that I can fix any errors I make in my comments.
+* As a logged in user, I want to be able to edit my reviews by clicking an Edit button associated with the Review.
+  * When I'm on the `/listing/:id` page:
+    * I can click "Edit" to make permanent changes to reviews that I have posted.
+      * So that I can fix any errors I make in my reviews.
 
-### Deleting Comments
+### Deleting Reviews
 
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-  * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a Comment I have posted.
+* As a logged in user, I want to be able to delete my reviews by clicking a Delete button associated with the Review.
+  * When I'm on the `/listing/:id` page:
+    * I can click "Delete" to permanently delete a Review I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 

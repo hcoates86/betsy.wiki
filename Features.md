@@ -1,6 +1,6 @@
-# Etsy Features List
+# Betsy Features List
 
-Etsy is an e-commerce site.
+Betsy is an e-commerce site where users can buy and sell big beautiful cows.
 
 ## Product Listings
 * All users should be able to view product listings.

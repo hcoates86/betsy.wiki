@@ -138,10 +138,3 @@
 
 ## 4. Search
 * Logged in or logged out users can search for listings
-
-# Bonus Features
-## 5. Categories
-* Categories to organize listings
-
-## 6. Favorites
-* Add listings to user favorites

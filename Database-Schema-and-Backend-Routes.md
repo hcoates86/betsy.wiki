@@ -52,7 +52,7 @@
 `GET /api/listings/:id/reviews/`
 * Returns all reviews belonging to a specific listing
 
-`POST /api/listings/:id/`
+`POST /api/listings/:id/reviews`
 * Creates a new review for a specific product listing
 
 

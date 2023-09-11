@@ -31,28 +31,28 @@
 `GET /api/listings/`
 * Returns the information for all Product Listings
 
-`POST /api/new-listing/`
+`POST /api/listings/new/`
 * Creates a Product Listing
 
-`PUT /api/listing/:id`
+`PUT /api/listings/:id`
 * Edits a Product Listing
 
-`GET /api/listing/:id`
+`GET /api/listings/:id`
 * Returns the information for one Product Listing
 
-`PUT /api/listing/:id`
+`PUT /api/listings/:id`
 * Edits a Product Listing
 
-`DELETE /api/listing/:id`
+`DELETE /api/listings/:id`
 * Deletes a product listing
 
-`POST /api/listing/:id/images`
+`POST /api/listings/:id/images`
 * Add an Image to a Listing based on the Listing's id
 
-`GET /api/listing/:id/reviews/`
+`GET /api/listings/:id/reviews/`
 * Returns all reviews belonging to a specific listing
 
-`POST /api/listing/:id/`
+`POST /api/listings/:id/`
 * Creates a new review for a specific product listing
 
 
